@@ -1,9 +1,9 @@
 {
-  "latest_version": "2.0.6.5",
+  "latest_version": "2.0.0.7",
   "release_date": "2026-01-09",
   "apk_url": "https://raw.githubusercontent.com/bangdc90/cai_dat_ai/main/app-voicebot.apk",
   "changelog": [
-    "Cai thien chat luong thu am thanh tu MICROPHONE (+30%)",
+    "update mới",
     "Phat am bao 1 lan khi khong co internet",
     "Phat phat am bao 2 lan khi chua kich hoat key",
     "Dieu chinh giao dien AI center"
